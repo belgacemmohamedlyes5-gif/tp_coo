@@ -7,7 +7,9 @@ authors = [
     { name = "Mohamed-Lyes Belgacem", email = "belgacemmohamedlyes5@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "django>=6.1.4",
+]
 
 [project.scripts]
 tp-coo = "tp_coo:main"
